@@ -1,0 +1,5 @@
+node,capacity_of_node,A_primary_deficit,B_compensatory_load,C_compensatory_load,residual_uncompensated
+A,0.0,30.0,,,
+B,50.0,,30.0,,
+C,40.0,,,0.0,
+Residual,0.0,,,,0.0

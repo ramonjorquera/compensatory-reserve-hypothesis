@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "Compensatory-reserve hypothesis: simulation code"
+version: 1.0.0
+date-released: 2026-11-16
+license: MIT
+authors:
+  - family-names: Stehberg
+    given-names: Jimmy
+    affiliation: "Universidad Andrés Bello"
+    orcid: "https://orcid.org/0000-0001-7897-9552"
+  - family-names: Varela
+    given-names: Luis Felipe
+    affiliation: "Hospital El Pino"
+  - family-names: Jorquera
+    given-names: Ramón A.
+    affiliation: "Universidad Andrés Bello"
+    orcid: "https://orcid.org/0000-0002-5460-1755"
+preferred-citation:
+  type: article
+  title: "Why do psychotropic drugs have specific effects and side effects? A compensatory-reserve hypothesis of brain disorders"
+  authors:
+    - family-names: Stehberg
+      given-names: Jimmy
+    - family-names: Varela
+      given-names: Luis Felipe
+    - family-names: Jorquera
+      given-names: Ramón A.
+  journal: "Lancet Psychiatry"
+  year: 2027
+  status: submitted
