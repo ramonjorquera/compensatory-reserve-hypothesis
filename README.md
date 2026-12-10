@@ -1,5 +1,7 @@
 # Compensatory-reserve hypothesis: simulation code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25067646.svg)](https://doi.org/10.5281/zenodo.25067646)
+
 Code and data for the minimal simulation and sensitivity analysis in:
 
 > Stehberg J, Varela LF, Jorquera RA. Why do psychotropic drugs have specific effects and side effects?

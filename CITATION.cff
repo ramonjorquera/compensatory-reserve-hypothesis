@@ -4,6 +4,7 @@ title: "Compensatory-reserve hypothesis: simulation code"
 version: 1.0.0
 date-released: 2026-11-16
 license: MIT
+doi: 10.5281/zenodo.25067646
 authors:
   - family-names: Stehberg
     given-names: Jimmy
